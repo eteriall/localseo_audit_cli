@@ -244,7 +244,9 @@ export async function advancedRules(
           controls: [...document.querySelectorAll("button,[role=button]")]
             .map((e) => e.textContent?.trim())
             .filter(
-              (t) => t && /load more|show more|показать|загрузить/i.test(t),
+              // The escaped alternatives match Russian labels for "show" and "load".
+              (t) =>
+                t && /load more|show more|\u043f\u043e\u043a\u0430\u0437\u0430\u0442\u044c|\u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044c/i.test(t),
             )
             .slice(0, 20),
           videos: [...document.querySelectorAll("video")].map((v) => ({
