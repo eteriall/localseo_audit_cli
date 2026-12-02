@@ -232,7 +232,7 @@ The package includes TypeScript types. The JSON report format is version `1`. Ne
 To use the GitHub release:
 
 ```bash
-npm install -g https://github.com/eteriall/localseo/releases/download/v0.1.1/localseo-0.1.1.tgz
+npm install -g https://github.com/eteriall/localseo_audit_cli/releases/download/v0.1.1/localseo-0.1.1.tgz
 localseo setup
 localseo http://localhost:3000
 ```
@@ -240,8 +240,8 @@ localseo http://localhost:3000
 To build from source:
 
 ```bash
-git clone https://github.com/eteriall/localseo.git
-cd localseo
+git clone https://github.com/eteriall/localseo_audit_cli.git
+cd localseo_audit_cli
 npm install
 npm run build
 node dist/cli.js setup
@@ -263,4 +263,4 @@ Tests use local test sites, Chromium and Lighthouse. Installing packages and the
 
 The source code uses the MIT licence. The Schema.org files have their own [licence notes](data/NOTICE.md).
 
-Report bugs or suggest checks in [GitHub Issues](https://github.com/eteriall/localseo/issues). Do not post passwords, secret headers or private website reports.
+Report bugs or suggest checks in [GitHub Issues](https://github.com/eteriall/localseo_audit_cli/issues). Do not post passwords, secret headers or private website reports.
