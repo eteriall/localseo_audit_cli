@@ -1,5 +1,9 @@
 # localseo
 
+[![npm version](https://img.shields.io/npm/v/localseo)](https://www.npmjs.com/package/localseo)
+[![Node.js 22+](https://img.shields.io/node/v/localseo)](https://nodejs.org/)
+[![MIT license](https://img.shields.io/github/license/eteriall/localseo_audit_cli)](LICENSE)
+
 Check your website's SEO before you put it online. localseo works with Next.js, React and static sites. It follows links, checks each page, and saves a report with problems and steps to fix them.
 
 You can run it on localhost. You do not need an account or an API key. The tool does not collect usage data.
